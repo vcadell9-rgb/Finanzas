@@ -1,0 +1,8 @@
+[
+  {"isin": "IE00B03HD316", "simbolo": "0P000015J7.F", "nombre": "Vanguard Global Stock Index € Hedged"},
+  {"isin": "IE00BYX5M476", "simbolo": "0P0001CJGK.F", "nombre": "Fidelity MSCI Emerging Markets Index"},
+  {"isin": "IE00B42W4L06", "simbolo": "0P0000XR9M.F", "nombre": "Vanguard Global Small-Cap Index"},
+  {"isin": "IE00B18GC888", "simbolo": "0P00012I69.F", "nombre": "Vanguard Global Bond Index € Hedged"},
+  {"isin": "IE00B4ND3602", "simbolo": "PPFB.DE",      "nombre": "iShares Physical Gold ETC"},
+  {"isin": "BTC",          "simbolo": "BTC-EUR",      "nombre": "Bitcoin"}
+]
