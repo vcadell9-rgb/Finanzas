@@ -11,6 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 actualizar_precios.py
+        env:
+          EODHD_KEY: ${{ secrets.EODHD_KEY }}
       - run: |
           git config user.name "precios-bot"
           git config user.email "precios-bot@users.noreply.github.com"

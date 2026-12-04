@@ -12,5 +12,8 @@
 5. Abre la dirección que te da Pages (https://TU-USUARIO.github.io/finanzas/) en el móvil
    → menú del navegador → "Añadir a pantalla de inicio".
 
-Para añadir o cambiar un fondo: edítalo en `activos.json` (el símbolo de Yahoo es opcional;
-si lo dejas vacío lo busca por ISIN) y pon el mismo ISIN en la app, en Ajustes.
+Los precios vienen de EODHD (plan gratuito). La clave va en Settings → Secrets and variables → Actions,
+con el nombre `EODHD_KEY`.
+
+Para añadir o cambiar un fondo: añádelo en `activos.json` con su código de EODHD
+(fondos: `ISIN.EUFUND`) y pon el mismo ISIN en la app, en Ajustes.
